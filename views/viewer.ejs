@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>yorcheats • viewer</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <main class="page">
+    <div class="topbar">
+      <div>
+        <h1 class="title" style="margin:0;">Projects</h1>
+        <p class="subtitle" style="margin:4px 0 0;">Browse uploads from nig</p>
+      </div>
+      <a class="btn secondary" href="/">Home</a>
+    </div>
+    <div class="projects">
+      <% if (!projects || projects.length === 0) { %>
+        <div class="card" style="grid-column: 1 / -1;">No projects yet.</div>
+      <% } else { %>
+        <% projects.forEach(project => { %>
+          <div class="project-card">
+            <div class="project-title"><%= project.title %></div>
+            <div class="muted line-clamp-2"><%= project.description %></div>
+            <div style="margin-top:6px;">
+              <a class="btn" href="/projects/<%= project.id %>">View</a>
+            </div>
+          </div>
+        <% }) %>
+      <% } %>
+    </div>
+  </main>
+</body>
+</html>

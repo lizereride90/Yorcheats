@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>yorcheats • new project</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <main class="page">
+    <div class="topbar">
+      <div>
+        <h1 class="title" style="margin:0;">Add project</h1>
+        <p class="subtitle" style="margin:4px 0 0;">Share a new item</p>
+      </div>
+      <a class="btn secondary" href="/nig/dashboard">Back</a>
+    </div>
+    <div class="card">
+      <% if (error) { %>
+        <div class="error"><%= error %></div>
+      <% } %>
+      <form class="form" action="/nig/new" method="post">
+        <label for="title">Project title</label>
+        <input id="title" name="title" value="<%= values.title %>" required />
+
+        <label for="description">Description</label>
+        <textarea id="description" name="description" required><%= values.description %></textarea>
+
+        <button class="btn" type="submit">Save project</button>
+      </form>
+    </div>
+  </main>
+</body>
+</html>

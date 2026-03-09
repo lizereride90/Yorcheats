@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>yorcheats • nig login</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <main class="page">
+    <div class="card">
+      <h1 class="title">Enter password</h1>
+      <p class="subtitle">Protected area for nig.</p>
+      <% if (error) { %>
+        <div class="error"><%= error %></div>
+      <% } %>
+      <form class="form" action="/nig/login" method="post">
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" placeholder="Password" required />
+        <button class="btn" type="submit">Continue</button>
+      </form>
+      <p class="subtitle" style="margin-top:18px;">or <a href="/">go back</a></p>
+    </div>
+  </main>
+</body>
+</html>

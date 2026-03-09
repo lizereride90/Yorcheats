@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title><%= project.title %> • yorcheats</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <main class="page">
+    <div class="topbar">
+      <div>
+        <h1 class="title" style="margin:0;"><%= project.title %></h1>
+        <p class="subtitle" style="margin:4px 0 0;">Uploaded <%= project.created_at %></p>
+      </div>
+      <a class="btn secondary" href="/viewer">Back</a>
+    </div>
+    <div class="card">
+      <p style="white-space: pre-wrap; line-height: 1.5;"><%= project.description %></p>
+    </div>
+  </main>
+</body>
+</html>
